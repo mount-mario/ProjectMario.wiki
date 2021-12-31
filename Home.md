@@ -3,7 +3,7 @@
 ## How to make a world.
 
 To make a world use the /wc command. It has 2 arguments that follow. These arguments are the world name and type.
-> E.X. /wtp Testworld void
+> E.X. /wc Testworld void
 
 > All Arguments for World Type
 * normal (Normal Minecraft World)
